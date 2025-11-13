@@ -1,0 +1,402 @@
+/* Font Awesome Custom Styles & Fixes */
+
+/* Ensure Font Awesome icons inherit colors */
+.fas,
+.far,
+.fal,
+.fad,
+.fab {
+    color: inherit;
+}
+
+/* Specific icon adjustments */
+.fa-code:before {
+    background: linear-gradient(135deg, var(--primary), var(--accent));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+/* Loading spinner animation */
+.fa-spinner {
+    animation: fa-spin 1s linear infinite;
+}
+
+@keyframes fa-spin {
+    0% {
+        transform: rotate(0deg);
+    }
+    100% {
+        transform: rotate(360deg);
+    }
+}
+
+/* Social media icons specific colors on hover */
+.social-links .fa-facebook-f:hover {
+    color: #1877f2 !important;
+}
+
+.social-links .fa-twitter:hover {
+    color: #1da1f2 !important;
+}
+
+.social-links .fa-instagram:hover {
+    color: #e4405f !important;
+}
+
+.social-links .fa-linkedin-in:hover {
+    color: #0a66c2 !important;
+}
+
+.social-links .fa-github:hover {
+    color: #6e5494 !important;
+}
+
+/* Service icons sizing */
+.service-icon .fas,
+.service-icon .far {
+    font-size: inherit;
+}
+
+/* Contact icons */
+.contact-icon .fas {
+    font-size: inherit;
+}
+
+/* Portfolio icons */
+.portfolio-img .fas {
+    font-size: inherit;
+    opacity: 0.9;
+}
+
+/* Hero section icons */
+.hero-btns .fas,
+.hero-btns .far {
+    font-size: 0.9em;
+}
+
+/* Navigation icons */
+.logo .fas {
+    font-size: 1.1em;
+}
+
+/* Button icons */
+.btn .fas,
+.btn .far {
+    font-size: 0.9em;
+    transition: transform 0.3s ease;
+}
+
+.btn:hover .fas,
+.btn:hover .far {
+    transform: translateX(3px);
+}
+
+/* Theme control icons */
+.theme-btn::after {
+    font-family: 'Font Awesome 6 Free';
+    font-weight: 900;
+}
+
+/* Specific icon animations */
+@keyframes bounce {
+    0%, 20%, 53%, 80%, 100% {
+        transform: translate3d(0, 0, 0);
+    }
+    40%, 43% {
+        transform: translate3d(0, -8px, 0);
+    }
+    70% {
+        transform: translate3d(0, -4px, 0);
+    }
+    90% {
+        transform: translate3d(0, -2px, 0);
+    }
+}
+
+.fa-bounce {
+    animation: bounce 1s ease infinite;
+}
+
+/* Pulse animation for attention icons */
+@keyframes pulse {
+    0% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.1);
+    }
+    100% {
+        transform: scale(1);
+    }
+}
+
+.fa-pulse {
+    animation: pulse 2s ease infinite;
+}
+
+/* Shake animation */
+@keyframes shake {
+    0%, 100% {
+        transform: translateX(0);
+    }
+    10%, 30%, 50%, 70%, 90% {
+        transform: translateX(-2px);
+    }
+    20%, 40%, 60%, 80% {
+        transform: translateX(2px);
+    }
+}
+
+.fa-shake {
+    animation: shake 0.5s ease-in-out;
+}
+
+/* Custom icon colors based on theme */
+[data-theme="neon"] .fa-code:before {
+    background: linear-gradient(135deg, #00ff88, #00ffff);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+[data-theme="cyberpunk"] .fa-code:before {
+    background: linear-gradient(135deg, #ff0080, #00ffff);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+[data-theme="luxury"] .fa-code:before {
+    background: linear-gradient(135deg, #d4af37, #ffd700);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+[data-theme="ocean"] .fa-code:before {
+    background: linear-gradient(135deg, #0066cc, #00cccc);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+/* Ensure proper alignment in flex containers */
+.fas,
+.far,
+.fal,
+.fad,
+.fab {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Fix for specific icon sizes in different contexts */
+.service-icon .fas {
+    line-height: 1;
+}
+
+.contact-icon .fas {
+    line-height: 1;
+}
+
+/* Loading states */
+.btn:disabled .fas,
+.btn:disabled .far {
+    opacity: 0.7;
+}
+
+/* Focus states for accessibility */
+.btn:focus .fas,
+.btn:focus .far,
+.theme-btn:focus::after {
+    outline: 2px solid var(--accent);
+    outline-offset: 2px;
+    border-radius: 2px;
+}
+
+/* Print styles for icons */
+@media print {
+    .fas,
+    .far,
+    .fal,
+    .fad,
+    .fab {
+        color: black !important;
+    }
+    
+    .social-links .fas,
+    .social-links .fab {
+        display: none;
+    }
+}
+
+/* Reduced motion support */
+@media (prefers-reduced-motion: reduce) {
+    .fa-spinner,
+    .fa-bounce,
+    .fa-pulse,
+    .fa-shake {
+        animation: none;
+    }
+    
+    .btn:hover .fas,
+    .btn:hover .far {
+        transform: none;
+    }
+}
+
+/* High contrast mode support */
+@media (prefers-contrast: high) {
+    .fas,
+    .far,
+    .fal,
+    .fad,
+    .fab {
+        color: currentColor !important;
+    }
+    
+    .fa-code:before {
+        background: none !important;
+        -webkit-text-fill-color: currentColor !important;
+        color: currentColor !important;
+    }
+}
+
+/* Dark mode adjustments for specific icons */
+@media (prefers-color-scheme: dark) {
+    .fas,
+    .far,
+    .fal,
+    .fad,
+    .fab {
+        opacity: 0.9;
+    }
+}
+
+/* Mobile-specific icon adjustments */
+@media (max-width: 768px) {
+    .service-icon .fas {
+        font-size: 3.5rem;
+    }
+    
+    .contact-icon .fas {
+        font-size: 2rem;
+    }
+    
+    .portfolio-img .fas {
+        font-size: 3.5rem;
+    }
+    
+    .social-links .fas,
+    .social-links .fab {
+        font-size: 1.4rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .service-icon .fas {
+        font-size: 3rem;
+    }
+    
+    .contact-icon .fas {
+        font-size: 1.8rem;
+    }
+    
+    .portfolio-img .fas {
+        font-size: 3rem;
+    }
+    
+    .social-links .fas,
+    .social-links .fab {
+        font-size: 1.3rem;
+    }
+}
+
+/* Custom icon animations for specific sections */
+.hero-btns .fa-arrow-right {
+    transition: transform 0.3s ease;
+}
+
+.hero-btns .btn:hover .fa-arrow-right {
+    transform: translateX(5px);
+}
+
+.service-card:hover .service-icon .fas {
+    animation: bounce 0.6s ease;
+}
+
+.contact-item:hover .contact-icon .fas {
+    animation: pulse 0.5s ease;
+}
+
+/* Specific icon colors for different services */
+.service-card:nth-child(1) .service-icon .fas {
+    color: var(--primary);
+}
+
+.service-card:nth-child(2) .service-icon .fas {
+    color: var(--secondary);
+}
+
+.service-card:nth-child(3) .service-icon .fas {
+    color: var(--accent);
+}
+
+/* Ensure Font Awesome Pro icons work if used */
+.fas.fa-duotone {
+    position: relative;
+}
+
+.fas.fa-duotone::before {
+    position: absolute;
+}
+
+/* Fix for Font Awesome stacking */
+.fa-stack {
+    display: inline-block;
+    height: 2em;
+    line-height: 2em;
+    position: relative;
+    vertical-align: middle;
+    width: 2em;
+}
+
+.fa-stack-1x,
+.fa-stack-2x {
+    left: 0;
+    position: absolute;
+    text-align: center;
+    width: 100%;
+}
+
+.fa-stack-1x {
+    line-height: inherit;
+}
+
+.fa-stack-2x {
+    font-size: 2em;
+}
+
+/* Custom icon styles for specific use cases */
+.stat .fas {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+    opacity: 0.8;
+}
+
+.testimonial .fa-quote-left {
+    font-size: 2rem;
+    opacity: 0.5;
+    margin-bottom: 1rem;
+}
+
+/* Loading spinner variations */
+.fa-spinner.fa-spin-fast {
+    animation: fa-spin 0.5s linear infinite;
+}
+
+.fa-spinner.fa-spin-slow {
+    animation: fa-spin 2s linear infinite;
+}

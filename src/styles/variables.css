@@ -1,0 +1,69 @@
+/* CSS Variables and Theme Definitions */
+:root {
+    /* Colors */
+    --primary: #6366f1;
+    --primary-dark: #4f46e5;
+    --secondary: #8b5cf6;
+    --light: #0f172a;
+    --dark: #f8fafc;
+    --accent: #06d6a0;
+    --success: #10b981;
+    --warning: #f59e0b;
+    --error: #ef4444;
+    
+    /* Gradients */
+    --gradient: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    --gradient-2: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+    --gradient-3: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+    
+    /* Effects */
+    --shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+    --shadow-lg: 0 35px 60px -15px rgba(0, 0, 0, 0.3);
+    --transition: all 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+    
+    /* Layout */
+    --radius: 20px;
+    --container-width: 1400px;
+    --header-height: 80px;
+}
+
+/* Theme Definitions */
+[data-theme="neon"] {
+    --primary: #00ff88;
+    --primary-dark: #00cc6a;
+    --secondary: #ff0080;
+    --light: #0a0a0a;
+    --dark: #ffffff;
+    --accent: #00ffff;
+    --gradient: linear-gradient(135deg, #00ff88 0%, #00ffff 100%);
+}
+
+[data-theme="cyberpunk"] {
+    --primary: #ff0080;
+    --primary-dark: #cc0066;
+    --secondary: #00ffff;
+    --light: #000000;
+    --dark: #00ff00;
+    --accent: #ffff00;
+    --gradient: linear-gradient(135deg, #ff0080 0%, #00ffff 100%);
+}
+
+[data-theme="luxury"] {
+    --primary: #d4af37;
+    --primary-dark: #b8941f;
+    --secondary: #c0c0c0;
+    --light: #1a1a1a;
+    --dark: #ffffff;
+    --accent: #ffd700;
+    --gradient: linear-gradient(135deg, #d4af37 0%, #ffd700 100%);
+}
+
+[data-theme="ocean"] {
+    --primary: #0066cc;
+    --primary-dark: #0052a3;
+    --secondary: #00cccc;
+    --light: #001f3f;
+    --dark: #ffffff;
+    --accent: #00ffcc;
+    --gradient: linear-gradient(135deg, #0066cc 0%, #00cccc 100%);
+}

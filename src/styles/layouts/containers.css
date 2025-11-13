@@ -1,0 +1,21 @@
+/* Container Styles */
+.container {
+    width: 90%;
+    max-width: var(--container-width);
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.container-sm {
+    width: 90%;
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.container-lg {
+    width: 90%;
+    max-width: 1600px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
